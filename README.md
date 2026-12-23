@@ -87,6 +87,7 @@ are penalized paths.
 
 - **[Patric](https://www.patricbrc.org/)** PATRIC, the Pathosystems Resource Integration Center, provides integrated
 data and analysis tools to support biomedical research on bacterial infectious diseases.
+- **[PhageScope](https://phagescope.deepomics.org/)** - An open-access bacteriophage database with comprehensive genome, phenotypic, taxonomic, functional, and 3D structural annotations, automatic online analyses, and interactive visualizations. [ [source](https://github.com/deepomicslab/PhageScope) | [NAR 2024](https://doi.org/10.1093/nar/gkad979) | [NAR 2026](https://doi.org/10.1093/nar/gkag1226) ]
 - **[Phamerator](https://phamerator.org/)** - Comparative genomics and genome exploration tool for bacteriophages.
 [ [source](https://github.com/scresawn/phamerator) ]
 - **[Phaster](https://phaster.ca/)** - Rapid identification and annotation of prophage sequences within bacterial
